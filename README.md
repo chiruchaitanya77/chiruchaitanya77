@@ -1,12 +1,13 @@
 <div align="center">
   <a href="https://chiru.info" target="_blank">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=210&section=header&text=Chiru%20Chaitanya&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Full-stack%20Builder%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" alt="Chiru Chaitanya - AI/ML developer and full-stack builder" width="100%" />
+  </a>
+
+  <a href="https://chiru.info" target="_blank">
     <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/3cf06a29-04a0-4466-9f83-ab6b9658149f/dempgi7-520f8d5f-63d4-4453-8822-dbc149ae27f8.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzNjZjA2YTI5LTA0YTAtNDQ2Ni05ZjgzLWFiNmI5NjU4MTQ5ZlwvZGVtcGdpNy01MjBmOGQ1Zi02M2Q0LTQ0NTMtODgyMi1kYmMxNDlhZTI3ZjguZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.TeuN0B5RgPUykYQkZXa8ArTYZ7GlxIpIVJUfQQMWCgM" alt="Cyberpunk cityscape" width="100%" />
   </a>
 
-  <h1>Hi, I’m Chiru Chaitanya <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30" alt="Waving hand" /></h1>
-  <h3>AI/ML Developer · Full-stack Builder · Problem Solver</h3>
-
-  <a href="https://chiru.info" target="_blank"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=06B6D4&center=true&vCenter=true&width=680&lines=Building+web+experiences+%26+intelligent+systems;Learning%2C+shipping+%26+improving+with+every+build." alt="Building web experiences and intelligent systems" /></a>
+  <p><sub>Building practical web experiences and intelligent systems.</sub></p>
 
   <p>
     <a href="https://github.com/chiruchaitanya77?tab=followers"><img src="https://img.shields.io/github/followers/chiruchaitanya77?label=Followers&style=for-the-badge&logo=github&color=4F46E5&labelColor=111827" alt="GitHub followers" /></a>
@@ -37,22 +38,22 @@
   </tr>
 </table>
 
-## Selected freelance work
+## Featured Projects
 
-<p>Client-facing websites designed for clear journeys, useful information, and focused conversion. The source repositories are private; each preview links to the public experience.</p>
+<p>A selection of client projects designed for clear journeys, useful information, and focused conversion. Each preview links to the live experience.</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://big-fish-collective.bigfishcollective.workers.dev/" target="_blank"><img src="./assets/freelance/big-fish.webp" alt="The Big Fish Collectives website preview" width="100%" /></a>
-      <h3 align="center">The Big Fish Collectives</h3>
-      <p align="center"><sub>Casting & talent representation · React · TypeScript · Cloudflare Workers · D1</sub></p>
+      <h3 align="center">Big Fish Collective</h3>
+      <p align="center"><sub>A casting platform for actors, crew, and producers.<br />Profiles and project briefs keep discovery simple.</sub></p>
       <p align="center"><a href="https://big-fish-collective.bigfishcollective.workers.dev/" target="_blank">Visit website ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://meek-twilight-96f4de.netlify.app/" target="_blank"><img src="./assets/freelance/shake-crazy.webp" alt="Shake Crazy website preview" width="100%" /></a>
-      <h3 align="center">Shake Crazy</h3>
-      <p align="center"><sub>Food truck experience · React · TypeScript · Express · GSAP</sub></p>
+      <h3 align="center">Shake Crazy Food Truck</h3>
+      <p align="center"><sub>A food truck site with live location and menu updates.<br />Customers can plan their visit and choose what to order.</sub></p>
       <p align="center"><a href="https://meek-twilight-96f4de.netlify.app/" target="_blank">Visit website ↗</a></p>
     </td>
   </tr>
@@ -60,13 +61,13 @@
     <td width="50%" valign="top">
       <a href="https://mbnc-396jpyx9s-chirus-projects-3a155289.vercel.app/" target="_blank"><img src="./assets/freelance/mbnc.webp" alt="MBNC Private Limited website preview" width="100%" /></a>
       <h3 align="center">MBNC Private Limited</h3>
-      <p align="center"><sub>Construction & infrastructure · Next.js · TypeScript · GSAP</sub></p>
+      <p align="center"><sub>A construction portfolio that showcases completed work.<br />It helps clients explore services and request a tailored quote.</sub></p>
       <p align="center"><a href="https://mbnc-396jpyx9s-chirus-projects-3a155289.vercel.app/" target="_blank">Visit website ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://onedoc-homecare.netlify.app/" target="_blank"><img src="./assets/freelance/onedoc-homecare.webp" alt="OneDoc HomeCare website preview" width="100%" /></a>
       <h3 align="center">OneDoc HomeCare</h3>
-      <p align="center"><sub>Home healthcare · React · TypeScript · Tailwind CSS · Vite</sub></p>
+      <p align="center"><sub>A home-care booking experience for patients and families.<br />Visitors can compare services, pricing, and appointment times.</sub></p>
       <p align="center"><a href="https://onedoc-homecare.netlify.app/" target="_blank">Visit website ↗</a></p>
     </td>
   </tr>
@@ -97,7 +98,7 @@
 ## Let’s connect
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/chiru-chaitanya/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="28" width="28" alt="Chiru Chaitanya on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/chiru-chaitanya/" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Chiru Chaitanya on LinkedIn" /></a>
   <a href="https://www.instagram.com/chiru_rkst_7/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Chiru on Instagram" /></a>
   <a href="https://www.threads.com/@chiru_rkst_7" target="_blank"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Chiru on Threads" /></a>
   <a href="https://www.facebook.com/chiru.chaitanya.96/" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Chiru Chaitanya on Facebook" /></a>
