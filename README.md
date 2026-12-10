@@ -11,13 +11,13 @@
 
 - 🌱 I’m currently learning **Flutter, RAG, PowerBI, DSA**
 
-- 👨‍💻 All of my projects are available at [my portfolio website](https://chirus-portfolio.netlify.app/)
+- 👨‍💻 All of my projects are available at [my portfolio website](https://chiru.info)
 
 - 💬 Ask me about **AI, ML, Embedded Systems**
 
 - 📫 How to reach me **chiruchaitanya77@gmail.com**
 
-- 📄 Know about me through [resume](https://drive.google.com/file/d/1e59rmlbdSwbTa3H85J6WrVeZ8LSYSrCO/view)
+- 📄 Know about me through [resume](https://drive.google.com/file/d/1kpddVOW-jao2z-8EbnDHqa-qkNHwPXOq/view)
 
 - ⚡ Fun fact **I'm spontaneously Funny 😁**
 
